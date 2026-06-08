@@ -1,0 +1,107 @@
+.iteam1,
+.iteam2,
+.iteam3,
+.iteam4 {
+    width: 300px;
+    height: 130px;
+    background-color: rgb(142, 142, 212);
+    border-radius: 10px;
+    display: block;
+    align-items: center;
+    text-align: center;
+}
+
+button {
+    background-color: aliceblue;
+    border-color: aliceblue;
+    border-radius: 5px;
+}
+
+.iteams-container {
+    display: block;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (min-width: 768px) {
+    .iteams-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .iteam1,
+    .iteam2,
+    .iteam3,
+    .iteam4 {
+        width: 180px;
+        height: 250px;
+        background-color: rgb(142, 142, 212);
+        border-radius: 10px;
+        display: block;
+        align-items: center;
+        justify-content: center;
+    }
+
+    button {
+        background-color: aliceblue;
+        border-color: aliceblue;
+        border-radius: 5px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .iteams-container {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .iteam1,
+    .iteam2,
+    .iteam3,
+    .iteam4 {
+        width: 500px;
+        height: 150px;
+        background-color: rgb(142, 142, 212);
+        border-radius: 10px;
+        display: block;
+        align-items: center;
+        justify-content: center;
+    }
+
+    button {
+        background-color: aliceblue;
+        border-color: aliceblue;
+        border-radius: 5px;
+    }
+}
+
+@media (min-width: 1920px) {
+    .iteams-container {
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+    }
+
+    .iteam1,
+    .iteam2,
+    .iteam3,
+    .iteam4 {
+        width: 500px;
+        height: 400px;
+        background-color: rgb(142, 142, 212);
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    button {
+        background-color: aliceblue;
+        border-color: aliceblue;
+        border-radius: 5px;
+    }
+}
